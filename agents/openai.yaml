@@ -1,0 +1,5 @@
+interface:
+  display_name: "Handcrafted Tech Deck Webpage"
+  short_description: "Handmade IT deck-style webpages and tools"
+  brand_color: "#3157FF"
+  default_prompt: "Use $handcrafted-tech-deck-webpage to build a compact interactive calculator with the handcrafted IT deck tone."
